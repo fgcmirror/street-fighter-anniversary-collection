@@ -1,0 +1,211 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="author" content="Capcom Entertainment, Inc.">
+<meta name="keywords"  content="capcom, street, fighter, megaman, resident, evil,onimusha, video, games">
+<meta name="description" content="Capcom Contests">
+<meta name="copyright" content="Copyright 2004 by Capcom Entertainment, Inc.">
+<title>Street Fighter Ultimate Sweepstakes Registration : Login</title>
+<style>
+
+A:link {
+	color: #FFCC00;
+}
+
+.new_reg_txt {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: bold;
+        color: #000000;
+}
+.new_reg_input {
+        border: 1px Solid #6B889A;
+        background-color: #FFFFFF;
+        font-family: Verdana, Arial, Helvetica, sans-serif;
+        font-size: 8pt;
+        color: #000000
+}
+.new_reg_button {
+        border: 1px Solid #7F9DB9;
+        font-family: Verdana, Arial, Helvetica, sans-serif;
+        font-size: 13px;
+        background-color: #DDDDDD;
+        color: #000000
+}
+A {
+        color: #000000
+}
+</style>
+
+</head>
+
+<body background="/image/reg_bg_sweepstakes_tall_wm2.jpg" topmargin="0" leftmargin="0" bgcolor="#FFFFFF" link="#FFFF66" vlink="#0000FF" alink="#FF0000" onload="setFocus();">
+<SCRIPT LANGUAGE="javascript" TYPE="text/javascript">
+<!--
+var iEmail = "What the--?! That's not a valid email address!";
+var whitespace = " \t\n\r";
+var iRequired = "Something's missing here... lemme see... I got it: You didn't fill in all the required fields.";
+var iPasswordRequired = "Something's missing here... lemme see... I got it: You didn't fill in your Password.";
+
+
+function warnInvalid(theField, s)
+{   theField.focus();
+    alert(s);
+    return false;
+}
+
+function checkString(theField, s, emptyOK)
+{   // Next line is needed on NN3 to avoid "undefined is not a number" error
+    // in equality comparison below.
+    if (checkString.arguments.length == 2) emptyOK = defaultEmptyOK;
+    if ((emptyOK == true) && (isEmpty(theField.value))) return true;
+    if (isWhitespace(theField.value))
+       return warnInvalid(theField, s);
+    else return true;
+}
+
+function isEmpty(s)
+{       if (typeof(s) == "undefined") return false;
+        if (typeof(s) == "number") s = s.toString();
+        return ((s == null) || (s.length == 0));
+}
+function isWhitespace(s)
+{   var i;
+    if (isEmpty(s)) return true; // Is s empty?
+    for (i = 0; i < s.length; i++)
+    {   var c = s.charAt(i); // When we find a non-whitespace character, return false.
+        if (whitespace.indexOf(c) == -1) return false;
+    }
+    return true; // All characters are whitespace.
+}
+
+function isEmail(s)
+{   if (isEmpty(s)) 
+       if (isEmail.arguments.length == 1) return defaultEmptyOK;
+       else return (isEmail.arguments[1] == true);
+    if (isWhitespace(s)) return false; // is s whitespace?
+    var sLength = s.length;
+    var i = 0
+    while ((i < sLength) && (s.charAt(i) != "@")) // look for @
+    { i++
+    }
+    if ((i >= sLength) || (s.charAt(i) != "@")) return false;
+    else i += 2;
+    while ((i < sLength) && (s.charAt(i) != ".")) // look for .
+    { i++
+    }
+    if ((i >= sLength - 1) || (s.charAt(i) != ".")) return false; // there must be at least one character after the .
+    else return true;
+}
+
+function checkEmail(theField, s, emptyOK)
+{   if (checkEmail.arguments.length == 2) emptyOK = defaultEmptyOK;
+    if ((emptyOK == true) && (isEmpty(theField.value))) return true;
+    else if (!isEmail(theField.value, false)) 
+       return warnInvalid(theField, s);
+    else return true;
+}
+
+function validateMe(form)
+{
+	return ( checkEmail(form.email,iEmail,false)  )
+}
+
+function setFocus(){
+	document.forms['theForm'].elements['email'].focus();
+}
+
+function launchWICCI() {
+        window.open("/insider/what_is_insider.html","usfs_wicci",'width=400,height=175');
+}
+// -->
+</SCRIPT>
+
+<table border="0" cellpadding="0" cellspacing="0" width="543" height="438">
+<tr>
+<td colspan="2"><img src="" alt="" width="0" height="50"></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="left">
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td valign="top" align="left"><img src="" alt="" width="20" height="0"></td>
+<td valign="top" align="left">
+<img src="/image/prize2.jpg">
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td><img src="" width="45" height="0" alt=""></td>
+<td valign="top" align="left">
+<form action="/cgi-bin/reg.cgi" method="post" name="theForm" onsubmit="return validateMe(this)">
+<input type="hidden" name="li" value="true">
+<input type="hidden" name="t" value="sffan">
+<table cellspacing="0" cellpadding="2" border="0" width="500" background="/image/sf_reg_msgbox_sm_clear.gif">
+<tr>
+        <td colspan="4"><img src="" alt="" width="0" height="14"></td>
+</tr>
+<tr>
+        <td colspan="4" class="new_reg_txt" align="center">
+
+                                <font style="font-size: 13px;">In order to enter the Sweepstakes you need to be a <a href="#" onclick="launchWICCI();">Capcom Insider</a>.</font>
+	</td>
+</tr>
+
+<tr>
+        <td colspan="4" class="new_reg_txt">
+                        <BR>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Not a <a href="#" onclick="launchWICCI();">Capcom Insider</a>, no problem! Click here and register as a <a href="#" onclick="launchWICCI();">Capcom Insider</a><br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;while entering the sweepstakes. It's easy.<BR>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#" onclick="launchWICCI();"><font style="font-size: 10px;">What is a Capcom Insider?</font></a><BR><BR>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<INPUT class="new_reg_button" TYPE="BUTTON" NAME="nologin" VALUE=" Become A Member " onclick="self.location.href='/cgi-bin/reg.cgi?t=sffan';">
+
+                        <input type="hidden" name="age" size="10">
+        </td>
+</tr>
+<tr>
+        <td colspan="4"><img src="" alt="" width="0" height="5"></td>
+</tr>
+<tr>
+        <td><img src="" alt="" width="20" height="0"></td>
+        <td colspan="2" class="new_reg_txt">
+			Already a <a href="#" onclick="launchWICCI();">Capcom Insider</a>? Well then, log in below to enter the Ultimate Street Fighter Sweepstakes!
+	</td>
+        <td><img src="" alt="" width="20" height="0"></td>
+</tr>
+<tr valign="top">
+	<td><img src="" alt="" width="20" height="0"></td>
+        <td class="new_reg_txt" align="left" width="31%" height="15">&nbsp;E-mail</td>
+        <td class="new_reg_txt" align="left" width="32%" height="15">&nbsp;Password</td>
+        <td><img src="" alt="" width="20" height="0"></td>
+</tr>
+<tr valign="top">
+        <td><img src="" alt="" width="20" height="0"></td>
+        <td class="new_reg_txt" align="left" width="33%" height="15"><input class="new_reg_input" type="text" name="email" size="25" onchange="checkEmail(this,iEmail,false)"></td>
+        <td class="new_reg_txt" align="left" width="33%" height="15"><input class="new_reg_input" type="password" name="passwd" size="25" onchange="checkString(this,iRequired,false)"></td>
+        <td><img src="" alt="" width="20" height="0"></td>
+</tr>
+<tr valign="top">
+        <td><img src="" alt="" width="20" height="0"></td>
+	<td colspan="3" align="right">
+<INPUT class="new_reg_button" TYPE="SUBMIT" NAME="SUBMIT" VALUE="Login">&nbsp;&nbsp;<INPUT class="new_reg_button" TYPE="RESET" NAME="RESET" VALUE="Reset">&nbsp;&nbsp;<INPUT class="new_reg_button" TYPE="button" NAME="close" VALUE=" Close " onclick="self.close();"><img src="" alt="" width="50" height="0">
+                        <input type="hidden" name="age" size="10">
+        </td>
+</tr>
+<tr>
+        <td colspan="4"><img src="" alt="" width="0" height="50"></td>
+</tr>
+</table>
+</form>
+
+</td>
+</tr>
+</table>
+
+<!-- End content area -->
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+2026-05-05 13:14:01 URL:http://localhost:52640/ [3921/3921] -> "localhost:52640/index.html.tmp.tmp" [1]
+http://localhost:52640/robots.txt:
+2026-05-05 13:14:01 ERROR 404: File not found.
+2026-05-05 13:14:01 URL: http://localhost:52640/system/ruffle/ruffle.js 200 OK
+unlink: No such file or directory
+2026-05-05 13:14:01 URL: http://localhost:52640/images/back.gif 200 OK
+unlink: No such file or directory
+2026-05-05 13:14:01 URL: http://localhost:52640/main_interface.swf 200 OK
+unlink: No such file or directory
+2026-05-05 13:14:01 URL: http://localhost:52640/sfac_footer.gif 200 OK
+unlink: No such file or directory
+Found no broken links.
+
+FINISHED --2026-05-05 13:14:01--
+Total wall clock time: 0.009s
+Downloaded: 1 files, 3.8K in 0s (1.22 GB/s)
